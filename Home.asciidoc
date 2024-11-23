@@ -1,0 +1,3 @@
+= VRE - __V__ektor __R__ender __E__ngine: Wiki
+
+This wiki will include some basic ways to use it as well as tips and tricks since there are no tutorials on this yet.
