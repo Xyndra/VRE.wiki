@@ -4,4 +4,4 @@ This wiki will include some basic ways to use it as well as tips and tricks sinc
 
 Tips and Tricks:
 
-- Creating your own xref:distance_funtions[distance functions]
+- Creating your own https://github.com/Xyndra/VRE/wiki/Distance-Functions[distance functions]
