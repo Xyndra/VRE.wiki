@@ -1,3 +1,7 @@
 = VRE - __V__ektor __R__ender __E__ngine: Wiki
 
 This wiki will include some basic ways to use it as well as tips and tricks since there are no tutorials on this yet.
+
+Tips and Tricks:
+
+- Creating your own xref:distance_funtions[distance functions]
