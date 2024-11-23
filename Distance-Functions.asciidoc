@@ -1,20 +1,18 @@
-:stem: latexmath
-
 [#distance_funtions]
 = Distance Functions
 
 In this page, I will detail my procedure to create distance functions taking the example of a sphere:
 
-. Get yourself the function for the outside of the shape stem:[(x+o_x)^2+(y+o_y)^2+(z+o_z)^2=r^2]
-(stem:[o] is the inverse of the offset of the sphere from the origin here)
-. Add a stretch factor to later solve for stem:[(dx+o_x)^2+(dy+o_y)^2+(dz+o_z)^2=r^2]
-. Solve for stem:[d]
-- stem:[d^2x^2+2dxo_x+o_x^2+d^2y^2+2dyo_y+o_y^2+d^2z^2+2dzo_z+o_z^2=r^2]
-- stem:[d^2(x^2+y^2+z^2) + 2d(xo_x+yo_y+zo_z) + o_x^2+o_y^2+o_z^2=r^2]
-- stem:[d^2(x^2+y^2+z^2) + 2d(xo_x+yo_y+zo_z) + (o_x^2+o_y^2+o_z^2-r^2)=0]
-- stem:[A=x²+y²+z²], stem:[B=2(xo_x+yo_y+zo_z)], stem:[C=o_x^2+o_y^2+o_z^2-r^2]; stem:[d^2A + 2dB + C=0]
-- stem:[d=\frac{-B\pm\sqrt{B^2-4AC}}{2A}]
-. Now, just return stem:[min(d)] (because of the stem:[\pm] in the formula) so that you get the front of the sphere
+. Get yourself the function for the outside of the shape $(x+o_x)^2 + (y+o_y)^2 + (z+o_z)^2 = r^2$
+($o$ is the inverse of the offset of the sphere from the origin here)
+. Add a stretch factor to later solve for $(dx+o_x)^2 + (dy+o_y)^2 + (dz+o_z)^2 = r^2$
+. Solve for $d$
+- $d^2 x^2 +2dxo_x+o_x^2 +d^2 y^2 +2dyo_y+o_y^2 +d^2 z^2 +2dzo_z+o_z^2 =r^2$
+- $d^2 (x^2 +y^2 +z^2) + 2d(xo_x+yo_y+zo_z) + o_x^2 +o_y^2 +o_z^2 =r^2$
+- $d^2 (x^2 +y^2 +z^2) + 2d(xo_x+yo_y+zo_z) + (o_x^2 +o_y^2 +o_z^2 -r^2)=0$
+- $A=x²+y²+z²$, $B=2(xo_x+yo_y+zo_z)$, $C=o_x^2 + o_y^2 + o_z^2 - r^2$; $d^2A + 2dB + C=0$
+- $d=\frac{-B\pm\sqrt{B^2-4AC}}{2A}$
+. Now, just return $min(d)$ (because of the $\pm$ in the formula) so that you get the front of the sphere
 
 Notes:
 
